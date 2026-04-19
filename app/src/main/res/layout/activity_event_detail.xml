@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imgDetail"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/event_ai" />
+
+        <!-- NAMA EVENT -->
+        <TextView
+            android:id="@+id/tvNama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_marginTop="12dp"
+            android:text="Nama Event"
+            android:textColor="#1A1A1A" />
+
+        <!-- KATEGORI -->
+        <TextView
+            android:id="@+id/tvKategori"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kategori"
+            android:layout_marginTop="6dp"
+            android:textColor="#444444" />
+
+        <!-- PENYELENGGARA -->
+        <TextView
+            android:id="@+id/tvPenyelenggara"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Penyelenggara"
+            android:layout_marginTop="6dp"
+            android:textColor="#444444" />
+
+        <!-- TANGGAL -->
+        <TextView
+            android:id="@+id/tvTanggal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tanggal"
+            android:layout_marginTop="6dp"
+            android:textColor="#444444" />
+
+        <!-- LOKASI -->
+        <TextView
+            android:id="@+id/tvLokasi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lokasi"
+            android:layout_marginTop="6dp"
+            android:textColor="#444444" />
+
+        <!-- DESKRIPSI -->
+        <TextView
+            android:id="@+id/tvDeskripsi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deskripsi"
+            android:layout_marginTop="12dp"
+            android:textColor="#333333" />
+
+        <!-- BUTTON -->
+        <Button
+            android:id="@+id/btnDaftar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daftar Event"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
